@@ -4,7 +4,6 @@ vendor/
 
 # Build output
 mcp-server/dist/
-mcp-server/server-build/
 
 # Environment
 .env
@@ -35,6 +34,3 @@ npm-debug.log*
 # never commit to the public repo). See ROADMAP.md for the public plan.
 SESSION-NEXT.md
 SESSION-*.md
-
-# Local per-site launchers (private endpoint names)
-launchers/

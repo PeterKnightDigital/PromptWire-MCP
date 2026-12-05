@@ -3,15 +3,15 @@
   "version": "1.13.0",
   "description": "MCP server for ProcessWire CMS integration",
   "type": "module",
-  "main": "server-build/index.js",
+  "main": "dist/index.js",
   "bin": {
-    "promptwire-server": "server-build/index.js"
+    "promptwire-server": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
     "watch": "tsc --watch",
-    "start": "node server-build/index.js",
-    "dev": "tsc && node server-build/index.js"
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
